@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>পিঠা ঘর</title>
+</head>
+<body>
+    <header>
+        <h1>Pitha Ghor</h1>
+    </header>
+    <main>
+        <fieldset>
+            <legend>Order Form</legend>
+            <label for="name">Name:</label><br>
+            <input type="text" id="name" name="name" required>
+            <br><br>
+            <label for="email">Email:</label><br>
+            <input type="email" id="email" name="email" required>
+            <br><br>
+            <label for="quantity">Quantity:</label><br>
+            <input type="number" id="quantity" name="quantity" min="1" required>
+        </fieldset>
+        <fieldset>
+            <legend>Type of Pitha</legend>
+            <input type="radio" id="puli-pitha" name="pitha-type" value="Puli Pitha" required>
+            <label for="puli-pitha">Puli Pitha</label><br>
+            <input type="radio" id="bhapa-pitha" name="pitha-type" value="Bhapa Pitha">
+            <label for="bhapa-pitha">Bhapa Pitha</label><br>
+            <input type="radio" id="patishapta" name="pitha-type" value="Patishapta">
+            <label for="patishapta">Patishapta</label><br>
+            <input type="radio" id="chomchom" name="pitha-type" value="Chomchom">   
+            <label for="chomchom">Chomchom</label><br>
+        </fieldset>
+        <fieldset>
+            <legend>Type of Bhorta</legend>
+            <input type="checkbox" id="alu-bhorta" name="bhorta-type" value="Alu Bhorta">
+            <label for="alu-bhorta">Alu Bhorta</label><br>
+            <input type="checkbox" id="begun-bhorta" name="bhorta-type" value="Begun Bhorta">
+            <label for="begun-bhorta">Begun Bhorta</label><br>
+            <input type="checkbox" id="misti-bhorta" name="bhorta-type" value="Misti Bhorta">
+            <label  for="misti-bhorta">Misti Bhorta</label><br> 
+        </fieldset>
+        <fieldset>
+            <legend>Additional Instructions</legend>
+            <textarea id="instructions" name="instructions" rows="4" cols="150%" placeholder="Enter any additional instructions here..."></textarea>
+        </fieldset>
+        <br>
+        <button type="submit">Submit Order</button>
+        <button type="reset">Reset Form</button>
+    </main>
+</body>
+</html>
